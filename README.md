@@ -1,4 +1,4 @@
-Forking this repo is a violation of GPL license even if you make no modifications.
+Forking this repo is a violation of the GPL license even if you make no modifications.
 
 **What?**
 
@@ -9,3 +9,7 @@ GPLv3 disallows linking such libraries. Therefore, anyone who forks this repo is
 **Why?**
 
 I think GPL licenses are a bit funny sometimes and perhaps not fully thought out.
+
+**Dependencies**
+
+The included library and its license is available at https://github.com/chris-pie/SuperCrispyHashLib
